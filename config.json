@@ -1,0 +1,11 @@
+{
+  "key_sounds": {
+    "Key.enter": "sounds/gunshot.mp3",
+    "Key.space": "sounds/space_sound.mp3",
+    "'a'": "sounds/letter_a.mp3"
+  },
+  "combo_sounds": {
+    "Key.cmd+Key.space": "sounds/combo1.mp3",
+    "Key.ctrl+'c'": "sounds/combo2.mp3"
+  }
+}
